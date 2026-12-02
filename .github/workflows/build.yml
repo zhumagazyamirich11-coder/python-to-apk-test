@@ -22,10 +22,6 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
         
-    - name: Download correct charset_normalizer
-      run: |
-        wget https://files.pythonhosted.org/packages/source/c/charset-normalizer/charset_normalizer-2.0.12.tar.gz -O charset_normalizer-2.0.12.tar.gz
-        
     - name: Install dependencies
       run: |
         sudo apt update
@@ -40,6 +36,7 @@ jobs:
     - name: Build APK
       run: |
         export PATH=$PATH:~/.local/bin
+        export PIP_NO_BINARY=charset_normalizer
         yes | buildozer -v android debug
         
     - name: Upload APK
