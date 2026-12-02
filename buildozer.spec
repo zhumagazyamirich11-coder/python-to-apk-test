@@ -13,4 +13,4 @@ android.archs = arm64-v8a
 android.api = 33
 android.minapi = 24
 android.ndk = 25b
-p4a.branch = release-2023.05.21
+p4a.branch = master
