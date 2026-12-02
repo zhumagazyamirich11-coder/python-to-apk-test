@@ -5,7 +5,7 @@ package.domain = org.test
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 0.1
-requirements = python3,kivy,./charset_normalizer-2.0.12.tar.gz
+requirements = python3,kivy,charset-normalizer==2.0.12
 orientation = portrait
 fullscreen = 1
 android.permissions = INTERNET
